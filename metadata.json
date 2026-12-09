@@ -1,0 +1,8 @@
+{
+  "name": "Remix NEXUS Research",
+  "description": "AI-powered research and knowledge workspace for analyzing papers, comparing documents, and synthesizing insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
